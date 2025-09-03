@@ -1,0 +1,39 @@
+ Dfd (c)
+1
+1
+1
+0
+0
+4
+1
+99
+'Si un articulo cuesta 80$ y su precio aumenta en un 25%, ¿Cuál será el nuevo precio del artículo?'
+6
+2
+1
+a
+2
+80
+1
+b
+2
+25
+6
+3
+1
+d
+5
+b/100
+1
+c
+3
+a*d
+1
+e
+3
+a+c
+4
+1
+43
+'El nuevo precio del articulo es de ',e,'$'
+1

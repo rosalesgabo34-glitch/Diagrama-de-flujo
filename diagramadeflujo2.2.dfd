@@ -1,0 +1,43 @@
+ Dfd (c)
+1
+1
+1
+0
+0
+4
+1
+96
+'Hallar el precio final de un articulo que vale 80$ que aumenta segun lo que ingrese un usuario'
+4
+1
+54
+'El aumento que ingrese el usuario tiene que ser en %'
+5
+1
+1
+b
+6
+1
+1
+a
+2
+80
+6
+3
+1
+d
+5
+b/100
+1
+c
+3
+a*d
+1
+e
+3
+a+c
+4
+1
+43
+'El nuevo precio del articulo es de ',e,'$'
+1

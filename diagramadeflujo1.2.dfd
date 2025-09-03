@@ -1,0 +1,43 @@
+ Dfd (c)
+1
+1
+1
+0
+0
+4
+1
+130
+'Con los datos ingresados de un usuario hallar la distancia real entre dos ciudades. Si la distancia de las 2 ciudades es de 7 cm'
+4
+1
+14
+'Y si 1 cm es'
+4
+1
+26
+'Ingresar los datos en km'
+5
+1
+1
+b
+6
+2
+1
+a
+1
+7
+1
+c
+1
+1
+6
+1
+1
+d
+5
+a*b/c
+4
+1
+47
+'La distancia real enttre las 2 ciudades es ',d
+1

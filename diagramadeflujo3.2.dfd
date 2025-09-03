@@ -1,0 +1,39 @@
+ Dfd (c)
+1
+1
+1
+0
+0
+4
+1
+157
+'Conocer el salario semanal de un obrero que trabaja 8 horas al día durante 5 días a la semana, el dinero que gana por hora lo proporcionara un usuario en $'
+5
+1
+1
+c
+6
+2
+1
+a
+1
+8
+1
+b
+1
+5
+6
+2
+1
+e
+3
+a*b
+1
+f
+3
+e*c
+4
+1
+45
+'El sueldo semanal del obrero sera de ',f,'$'
+1
