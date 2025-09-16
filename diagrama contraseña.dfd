@@ -1,0 +1,42 @@
+ Dfd (c)
+1
+1
+1
+0
+0
+4
+1
+23
+'Ingrese su contraseña'
+5
+1
+10
+contraseña
+6
+1
+8
+password
+5
+12345
+9
+1
+21
+contraseña !=password
+4
+1
+27
+'Verificando la contraseña'
+4
+1
+41
+'Contraseña incorrecta ingrese una nueva'
+5
+1
+10
+contraseña
+11
+4
+1
+37
+'Contraseña correcta puede continuar'
+1
